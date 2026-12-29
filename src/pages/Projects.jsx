@@ -154,7 +154,7 @@ export default function Projects(){
         }
     ]
 
-    var unhovered_state = "flex flex-col lg:flex-row justify-between items-center w-full mt-0 mb-0 cursor-pointer border border-transparent white:hover:border-gray-200 graytheme:hover:border-gray-700 accent:hover:border-cyan-800 p-4"
+    var unhovered_state = "flex flex-col lg:flex-row justify-between items-center w-full mt-0 mb-0 cursor-pointer border border-transparent white:hover:border-gray-200 graytheme:hover:border-gray-800 accent:hover:border-violet-900 p-4"
 
     var [project_div_className, setProjectDivClass] = useState(unhovered_state)
 
