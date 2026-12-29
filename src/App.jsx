@@ -40,10 +40,10 @@ function App() {
 
       <div className={themeColor}>
 
-        <div className="white:bg-white graytheme:bg-zinc-800 accent:bg-cyan-900">
+        <div className="white:bg-[#f0f0e6] graytheme:bg-zinc-800 accent:bg-[#2b247c]">
 
           {/* ===================== Image Modal =================== */}
-            <ImageModal 
+            <ImageModal   
               aboutimg={aboutimg}
               modalClass={modal_class} 
               setModalClass={setModalClass} 

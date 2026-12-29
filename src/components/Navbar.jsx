@@ -109,11 +109,11 @@ export default function Navbar({ themeColor, setThemeColor }){
                                 onClick={ () => { setThemeColor("graytheme") }}>
                             </span>
                             <span 
-                                className="bg-white border border-black rounded-full h-5 w-5 ml-2 mr-2 cursor-pointer"
+                                className="bg-[#B7B6AD] border border-[#D2D0C4] rounded-full h-5 w-5 ml-2 mr-2 cursor-pointer"
                                 onClick={ () => { setThemeColor("white") }}>
                             </span>
                             <span 
-                                className="bg-cyan-800 border border-black rounded-full h-5 w-5 ml-2 cursor-pointer" 
+                                className="bg-[#672ac8] border border-black rounded-full h-5 w-5 ml-2 cursor-pointer" 
                                 onClick={ () => { setThemeColor("accent") }}>
                             </span>
                         </div>
