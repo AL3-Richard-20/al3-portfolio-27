@@ -30,9 +30,6 @@ function App() {
   const [aboutimg, setAboutImg] = useState("No Result")
   const [modal_class, setModalClass] = useState(modal_class_hidden)
 
-  // bg-cyan-900
-  // bg-zinc-800
-
   return (
     <BrowserRouter>
 
